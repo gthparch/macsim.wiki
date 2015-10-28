@@ -1,4 +1,4 @@
-# How to build macsim #
+# How to build macsim (stand alone)#
 
 Currently, MacSim support only SCons build process.
 Note that we will keep automake process only for the macsim-sst build, which is described in this [page](http://code.google.com/p/macsim/wiki/BuildingMacsimSST).
